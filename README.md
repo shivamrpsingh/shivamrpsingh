@@ -16,6 +16,6 @@ I build and run whole products with a team of AI agents: I plan the work, direct
 - [How I build](https://shivam-singh-portfolio-36lf.onrender.com/how-i-build/): my working year with AI agents, counted from real history.
 - [Ideas lab](https://shivam-singh-portfolio-36lf.onrender.com/ideas/): what exists today and where each idea could go.
 
-Background: embedded systems, then cloud, then AI products. M.S., San Francisco State University. PMP, CSPO.
+Background: embedded systems, then cloud, then AI products. M.S., San Francisco State University. PMP.
 
 [LinkedIn](https://www.linkedin.com/in/shivamrpsingh)
